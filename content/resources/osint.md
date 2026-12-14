@@ -29,6 +29,9 @@ Find profiles across social media platforms.
 | **Sherlock** | Hunt down social media accounts by username. | `python3 sherlock.py <USERNAME>` |
 | **Namechk** | Check username availability across many sites. | [namechk.com](https://namechk.com/) |
 | **WhatsMyName** | Fast username enumeration. | [whatsmyname.app](https://whatsmyname.app/) |
+| **UserSearch** | Research usernames, email addresses and phone numbers across public and premium data in one platform. | [usersearch.com](https://usersearch.com/) |
+
+UserSearch: some username searches need no account; full access requires an account, and premium data is paid.
 
 ---
 
